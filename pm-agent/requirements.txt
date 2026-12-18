@@ -1,0 +1,16 @@
+# Agent framework
+langchain>=1.0,<2
+langchain-groq
+python-dotenv
+
+# Data + models
+pandas
+numpy
+joblib
+# The RUL model (models/cmapss_v2_FD002.joblib) was saved with 1.9.1. Pickled sklearn models are only
+# safe to load on the SAME version. 1.9.1 needs Python 3.12 or newer.
+# After upgrading, re-run `python train_model.py` so the AI4I model is saved with 1.9.1 too.
+scikit-learn==1.9.1
+
+# Terminal: keeps live alerts above the line you are typing
+prompt_toolkit

@@ -1,0 +1,21 @@
+Rows: 10000 | failures: 339 (3.39%)
+Features used: ['Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']  (+ engineered inside the pipeline: ['temp_diff', 'power_w', 'wear_x_torque'])
+Left out on purpose: ['TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+
+=== 5-fold out-of-fold results (every row scored by a model that never saw it) ===
+Rule baseline (any rule triggered)      : precision 0.966 | recall 0.850 | F1 0.904
+
+RF raw features only
+  ROC-AUC 0.971 | PR-AUC 0.789 | Brier 0.0146
+  at threshold 0.30: precision 0.742 | recall 0.723 | F1 0.732
+  at threshold 0.50: precision 0.913 | recall 0.525 | F1 0.667
+
+RF + engineered features
+  ROC-AUC 0.979 | PR-AUC 0.902 | Brier 0.0071
+  at threshold 0.30: precision 0.889 | recall 0.850 | F1 0.869
+  at threshold 0.50: precision 0.972 | recall 0.808 | F1 0.882
+
+=== Do the risk bands mean something? (actual failure rate inside each band) ===
+  Low (<30%)       rows  9676 | actual failure rate 0.5%
+  Medium (30-60%)  rows    58 | actual failure rate 37.9%
+  High (>60%)      rows   266 | actual failure rate 100.0%

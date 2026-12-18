@@ -1,0 +1,15 @@
+﻿.env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+data/ai4i2020.csv
+data/pm_agent.db
+data/live/
+data/cmapss/test_*.txt
+data/cmapss/train_*.txt
+data/cmapss/RUL_*.txt
+reports/
+models/*.pkl
+models/rul_verification.json

@@ -1,0 +1,4 @@
+Put the two NASA C-MAPSS files for subset FD002 here:
+  test_FD002.txt   (engine telemetry the live plant replays)
+  RUL_FD002.txt    (true remaining life, used only by verify_rul.py)
+Download: https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data
